@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="1705" viewBox="0 0 750 1705" role="img" aria-labelledby="update-title update-desc">
+<title id="update-title">一条新消息，如何改写记忆？</title>
+<desc id="update-desc">教学假设，12秒循环。先保留两条不可覆盖的原始记录：source1是周六10点在A馆，source2是改到B馆时间不变。AI更新Topic为周六10点、B馆、原定A馆，各项关联对应原文。程序校验原文未改、结构和引用，但不保证事实正确；通过后从已接受的笔记重建关系、事件时间和最近创建视图。四步属于写入过程，不表示查询时必须按固定顺序检索。</desc>
+<g font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<rect x="0" y="0" width="750" height="1705" rx="0" fill="#FBF8F1"/>
+<rect x="38" y="34" width="7" height="28" rx="3" fill="#147D73"/>
+<text x="58" y="59" font-size="27" fill="#147D73" font-weight="600" text-anchor="start" >SoMem · 一次记忆更新</text>
+<text x="35" y="122" font-size="39" fill="#173444" font-weight="650" text-anchor="start" >一条新消息，如何改写记忆？</text>
+<text x="35" y="170" font-size="30" fill="#65756F" font-weight="400" text-anchor="start" >教学假设 · 四步更新过程示意</text>
+<rect x="35" y="206" width="680" height="335" rx="23" fill="#FFFFFF" stroke="#DDDCD3" stroke-width="2"/>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.035;0.23;0.25;1" dur="12s" begin="0s" repeatCount="indefinite"/><rect x="35" y="206" width="680" height="335" rx="23" fill="none" stroke="#147D73" stroke-width="4"/></g>
+<circle cx="77" cy="254" r="23" fill="#E7EFE8"/>
+<text x="77" y="265" font-size="29" fill="#147D73" font-weight="650" text-anchor="middle" >1</text>
+<text x="116" y="266" font-size="32" fill="#173444" font-weight="650" text-anchor="start" >先存原文，不覆盖旧记录</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.035;0.23;0.25;1" dur="12s" begin="0s" repeatCount="indefinite"/><circle cx="77" cy="254" r="23" fill="#147D73"/><text x="77" y="265" font-size="29" fill="#FFFFFF" font-weight="650" text-anchor="middle" >1</text></g>
+<rect x="61" y="295" width="628" height="103" rx="13" fill="#F4F3EC"/>
+<text x="82" y="335" font-size="28" fill="#147D73" font-weight="600" text-anchor="start" >source1</text>
+<text x="82" y="375" font-size="33" fill="#173444" font-weight="500" text-anchor="start" >周六 10:00，A 馆</text>
+<rect x="61" y="405" width="628" height="103" rx="13" fill="#EEF5EE"/>
+<text x="82" y="445" font-size="28" fill="#147D73" font-weight="600" text-anchor="start" >source2</text>
+<text x="82" y="485" font-size="33" fill="#173444" font-weight="500" text-anchor="start" >改到 B 馆，时间不变</text>
+<line x1="375" y1="550" x2="375" y2="574" stroke="#A8B5AA" stroke-width="3" />
+<path d="M367 566 L375 574 L383 566" fill="none" stroke="#A8B5AA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="35" y="584" width="680" height="336" rx="23" fill="#FFFFFF" stroke="#DDDCD3" stroke-width="2"/>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.275;0.50;0.525;1" dur="12s" begin="0s" repeatCount="indefinite"/><rect x="35" y="584" width="680" height="336" rx="23" fill="none" stroke="#147D73" stroke-width="4"/></g>
+<circle cx="77" cy="632" r="23" fill="#E7EFE8"/>
+<text x="77" y="643" font-size="29" fill="#147D73" font-weight="650" text-anchor="middle" >2</text>
+<text x="116" y="644" font-size="32" fill="#173444" font-weight="650" text-anchor="start" >AI 修改 Topic 笔记</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.275;0.50;0.525;1" dur="12s" begin="0s" repeatCount="indefinite"/><circle cx="77" cy="632" r="23" fill="#147D73"/><text x="77" y="643" font-size="29" fill="#FFFFFF" font-weight="650" text-anchor="middle" >2</text></g>
+<text x="64" y="694" font-size="28" fill="#65756F" font-weight="400" text-anchor="start" >记下什么</text>
+<text x="418" y="694" font-size="28" fill="#65756F" font-weight="400" text-anchor="start" >关联哪条原文</text>
+<line x1="64" y1="711" x2="686" y2="711" stroke="#DEDCD2" stroke-width="2" />
+<text x="64" y="759" font-size="34" fill="#173444" font-weight="550" text-anchor="start" >周六 10:00</text>
+<line x1="313" y1="748" x2="386" y2="748" stroke="#147D73" stroke-width="2.5" />
+<path d="M379 741 L386 748 L379 755" fill="none" stroke="#147D73" stroke-width="2.5"/>
+<text x="416" y="759" font-size="30" fill="#147D73" font-weight="550" text-anchor="start" >source1 + source2</text>
+<text x="64" y="814" font-size="34" fill="#173444" font-weight="550" text-anchor="start" >B 馆</text>
+<line x1="313" y1="803" x2="386" y2="803" stroke="#147D73" stroke-width="2.5" />
+<path d="M379 796 L386 803 L379 810" fill="none" stroke="#147D73" stroke-width="2.5"/>
+<text x="416" y="814" font-size="30" fill="#147D73" font-weight="550" text-anchor="start" >source2</text>
+<text x="64" y="869" font-size="34" fill="#173444" font-weight="550" text-anchor="start" >原定 A 馆</text>
+<line x1="313" y1="858" x2="386" y2="858" stroke="#147D73" stroke-width="2.5" />
+<path d="M379 851 L386 858 L379 865" fill="none" stroke="#147D73" stroke-width="2.5"/>
+<text x="416" y="869" font-size="30" fill="#147D73" font-weight="550" text-anchor="start" >source1</text>
+<line x1="375" y1="930" x2="375" y2="954" stroke="#A8B5AA" stroke-width="3" />
+<path d="M367 946 L375 954 L383 946" fill="none" stroke="#A8B5AA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="35" y="963" width="680" height="257" rx="23" fill="#FFFFFF" stroke="#DDDCD3" stroke-width="2"/>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.525;0.55;0.70;0.725;1" dur="12s" begin="0s" repeatCount="indefinite"/><rect x="35" y="963" width="680" height="257" rx="23" fill="none" stroke="#147D73" stroke-width="4"/></g>
+<circle cx="77" cy="1011" r="23" fill="#E7EFE8"/>
+<text x="77" y="1022" font-size="29" fill="#147D73" font-weight="650" text-anchor="middle" >3</text>
+<text x="116" y="1023" font-size="32" fill="#173444" font-weight="650" text-anchor="start" >程序校验结构与引用</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.525;0.55;0.70;0.725;1" dur="12s" begin="0s" repeatCount="indefinite"/><circle cx="77" cy="1011" r="23" fill="#147D73"/><text x="77" y="1022" font-size="29" fill="#FFFFFF" font-weight="650" text-anchor="middle" >3</text></g>
+<text x="65" y="1078" font-size="30" fill="#173444" font-weight="400" text-anchor="start" >原文未改 · 结构合法 · 引用可解析</text>
+<rect x="61" y="1111" width="628" height="71" rx="13" fill="#F7EBDF"/>
+<text x="375" y="1158" font-size="33" fill="#D97942" font-weight="600" text-anchor="middle" >通过校验 ≠ 事实一定正确</text>
+<line x1="375" y1="1230" x2="375" y2="1254" stroke="#A8B5AA" stroke-width="3" />
+<path d="M367 1246 L375 1254 L383 1246" fill="none" stroke="#A8B5AA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="35" y="1263" width="680" height="272" rx="23" fill="#FFFFFF" stroke="#DDDCD3" stroke-width="2"/>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.725;0.75;0.95;0.975;1" dur="12s" begin="0s" repeatCount="indefinite"/><rect x="35" y="1263" width="680" height="272" rx="23" fill="none" stroke="#147D73" stroke-width="4"/></g>
+<circle cx="77" cy="1311" r="23" fill="#E7EFE8"/>
+<text x="77" y="1322" font-size="29" fill="#147D73" font-weight="650" text-anchor="middle" >4</text>
+<text x="116" y="1323" font-size="32" fill="#173444" font-weight="650" text-anchor="start" >通过后，重建三种视图</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.725;0.75;0.95;0.975;1" dur="12s" begin="0s" repeatCount="indefinite"/><circle cx="77" cy="1311" r="23" fill="#147D73"/><text x="77" y="1322" font-size="29" fill="#FFFFFF" font-weight="650" text-anchor="middle" >4</text></g>
+<rect x="62" y="1352" width="192" height="112" rx="14" fill="#EDF3EC"/>
+<text x="158" y="1396" font-size="34" fill="#147D73" font-weight="650" text-anchor="middle" >关系</text>
+<text x="158" y="1439" font-size="28" fill="#65756F" font-weight="400" text-anchor="middle" >文档关联</text>
+<rect x="279" y="1352" width="192" height="112" rx="14" fill="#EDF3EC"/>
+<text x="375" y="1396" font-size="34" fill="#147D73" font-weight="650" text-anchor="middle" >时间</text>
+<text x="375" y="1439" font-size="28" fill="#65756F" font-weight="400" text-anchor="middle" >事件时间</text>
+<rect x="496" y="1352" width="192" height="112" rx="14" fill="#EDF3EC"/>
+<text x="592" y="1396" font-size="34" fill="#147D73" font-weight="650" text-anchor="middle" >最近</text>
+<text x="592" y="1439" font-size="28" fill="#65756F" font-weight="400" text-anchor="middle" >创建顺序</text>
+<text x="375" y="1507" font-size="30" fill="#173444" font-weight="400" text-anchor="middle" >由程序从已接受的笔记派生</text>
+<line x1="35" y1="1574" x2="715" y2="1574" stroke="#DEDCD2" stroke-width="2" />
+<text x="35" y="1621" font-size="30" fill="#65756F" font-weight="400" text-anchor="start" >这是写入流程。查询时，按需选择入口。</text>
+<text x="35" y="1667" font-size="26" fill="#65756F" font-weight="400" text-anchor="start" >12 秒循环仅为讲解节奏，不代表实际耗时。</text>
+</g>
+</svg>
